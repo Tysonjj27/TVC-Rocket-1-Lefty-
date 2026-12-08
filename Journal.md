@@ -45,3 +45,19 @@ Determine PWM limits for MG90S servos on wowki and begin CAD drafting for the in
 *Next steps
 -Still aiming for staic testing in december
 -print gimbal parts throughout week
+
+
+##12/8/2026
+
+*Updates
+-Faced more printing issues that i'll share in my pictures and videos section of the repo
+-Reprinted dummy motor with correct dimensions, finished printing the motor tube.
+-Dried out my PETG fillament for my printer since many printer issues stemed from that and a loose thermistor wire.
+-Modeled my inner gimbal ring and should have the outer gimbal ring done within the week.
+
+*Objective
+-Assemble the last parts for the Gimbal
+-Start the wiring and coding of the Teensy 4.1 as the 3rd and last part prints
+
+*Next steps/Dates
+-Have at least 1 test of the fully assembled physical gimbal done by the end of the month.
