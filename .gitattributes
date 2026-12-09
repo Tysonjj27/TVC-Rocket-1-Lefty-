@@ -1,8 +1,20 @@
+<<<<<<< HEAD
 *.slddrw filter=lfs diff=lfs merge=lfs -text
 *.stl filter=lfs diff=lfs merge=lfs -text
+=======
+*.sldasm filter=lfs diff=lfs merge=lfs -text
+*.stl filter=lfs diff=lfs merge=lfs -text
+*.step filter=lfs diff=lfs merge=lfs -text
+*.3mf filter=lfs diff=lfs merge=lfs -text
+>>>>>>> e5072f68f017e0eaa2972982870c361f934a395c
 *.SLDPRT filter=lfs diff=lfs merge=lfs -text
 *.SLDASM filter=lfs diff=lfs merge=lfs -text
 *.SLDDRW filter=lfs diff=lfs merge=lfs -text
 *.STL filter=lfs diff=lfs merge=lfs -text
 *.sldprt filter=lfs diff=lfs merge=lfs -text
+<<<<<<< HEAD
 *.sldasm filter=lfs diff=lfs merge=lfs -text
+=======
+*.slddrw filter=lfs diff=lfs merge=lfs -text
+*.stp filter=lfs diff=lfs merge=lfs -text
+>>>>>>> e5072f68f017e0eaa2972982870c361f934a395c
